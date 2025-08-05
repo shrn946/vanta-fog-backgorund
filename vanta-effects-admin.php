@@ -3,7 +3,7 @@
 Plugin Name: Vanta.js Background Wordpress
 Description: Adds customizable Vanta.js background options to your WordPress site.
 Version: 1.1
-Author: Your Name
+Author: WP DESIGN LAB
 */
 
 add_action('admin_menu', 'vanta_effects_menu');
@@ -141,3 +141,4 @@ add_filter('pre_update_option_vanta_speed', function($value) {
     $value = floatval($value);
     return min(max($value, 0), 5);
 });
+
